@@ -156,8 +156,9 @@ export default function Comment({
       if (context) {
         setLikes(context.previousLikes)
       }
-
-      toast.error(err.response?.data?.message)
+toast.error(
+  err.response?.data?.message ?? 'Something went wrong. Please try again.'
+)
     },
   })
 
@@ -213,7 +214,9 @@ export default function Comment({
     },
 
     onError: (err) => {
-      toast.error(err.response?.data?.message)
+      toast.error(
+  err.response?.data?.message ?? 'Something went wrong. Please try again.'
+)
     },
   })
 
@@ -243,7 +246,9 @@ export default function Comment({
     },
 
     onError: (err) => {
-      toast.error(err.response?.data?.message)
+      toast.error(
+  err.response?.data?.message ?? 'Something went wrong. Please try again.'
+)
     },
   })
 
@@ -266,7 +271,9 @@ export default function Comment({
     },
 
     onError: (err) => {
-      toast.error(err.response?.data?.message)
+     toast.error(
+  err.response?.data?.message ?? 'Something went wrong. Please try again.'
+)
     },
   })
 

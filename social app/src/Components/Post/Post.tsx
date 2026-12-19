@@ -117,8 +117,10 @@ export default function Post({
     },
 
     onError: (err) => {
-      toast.error(err.response?.data?.message)
-    },
+  toast.error(
+    err.response?.data?.message ?? 'Failed to share post'
+  )
+},
   })
 
   function handleShare(e: React.FormEvent<HTMLFormElement>) {
